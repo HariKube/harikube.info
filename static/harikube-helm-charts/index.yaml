@@ -9,7 +9,7 @@ entries:
       charts.openshift.io/name: harikube
     apiVersion: v2
     appVersion: 0.16.3
-    created: "2026-11-27T22:13:54.2209547+01:00"
+    created: "2026-12-08T13:11:41.623532455+01:00"
     dependencies:
     - name: vcluster
       repository: https://charts.loft.sh
@@ -33,7 +33,7 @@ entries:
       catalog.cattle.io/release-name: harikube
     apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-11-27T22:13:54.208345862+01:00"
+    created: "2026-12-08T13:11:41.613513824+01:00"
     dependencies:
     - name: vcluster
       repository: https://charts.loft.sh
@@ -54,7 +54,7 @@ entries:
       catalog.cattle.io/release-name: harikube
     apiVersion: v2
     appVersion: 0.14.5
-    created: "2026-11-27T22:13:54.195529105+01:00"
+    created: "2026-12-08T13:11:41.600066549+01:00"
     dependencies:
     - name: vcluster
       repository: https://charts.loft.sh
@@ -68,4 +68,4 @@ entries:
     urls:
     - https://harikube.info/harikube-helm-charts/harikube-0.14.5.tgz
     version: 0.14.5
-generated: "2026-11-27T22:13:54.184767624+01:00"
+generated: "2026-12-08T13:11:41.588500861+01:00"
