@@ -3,8 +3,8 @@ title: "Build Your Kubernetes Platform-as-a-Service Today"
 date: 2025-11-06
 author: "Richard Kovacs"
 description: "Learn how to crush the biggest scalability bottlenecks in Kubernetes with open-source."
-categories: ["Open Source", "Platform Engineering"]
-tags: ["kubernetes", "paas", "open-source", "etcd", "scalability", "control-plane"]
+categories: ["Platform Engineers"]
+tags: ["kubernetes", "paas", "open-source", "etcd", "scalability", "control-plane", "platform-engineering", "architecture"]
 featured_image: "/images/blog/build-your-kubernetes-platform-as-a-service-today.png"
 ---
 

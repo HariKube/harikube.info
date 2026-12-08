@@ -3,8 +3,8 @@ title: "From Weeks to Days: Building Your Service Without Glue Code"
 date: 2026-09-30
 author: "Richard Kovacs"
 description: "How HariKube removes integration overhead so teams can ship faster with a simpler, unified platform for microservices, serverless triggers, and AI agents."
-categories: ["Architecture", "AI", "Business Strategy", "Developer Productivity"]
-tags: ["kubernetes", "developer-experience", "ai-agents", "cloud-native", "simplicity", "time-to-market", "harikube"]
+categories: ["Application Developers", "Technical Leaders"]
+tags: ["kubernetes", "developer-experience", "ai-agents", "cloud-native", "simplicity", "time-to-market", "harikube", "architecture", "business-strategy", "developer-productivity"]
 featured_image: "/images/blog/building-your-service-without-glue-code.png"
 ---
 

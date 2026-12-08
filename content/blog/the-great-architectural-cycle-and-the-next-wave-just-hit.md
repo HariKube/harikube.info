@@ -3,8 +3,8 @@ title: "The Great Architectural Cycle; And the Next Wave Just Hit"
 date: 2026-09-03
 author: "Richard Kovacs"
 description: "How shared resource state supports Kubernetes scaling, application platforms, event-driven AI agents, and Kafka streaming."
-categories: ["Architecture", "Platform Engineering"]
-tags: ["software-architecture", "platform-engineering", "kubernetes", "developer-productivity", "service-model", "cloud-native"]
+categories: ["Technical Leaders", "Platform Engineers"]
+tags: ["software-architecture", "platform-engineering", "kubernetes", "developer-productivity", "service-model", "cloud-native", "architecture", "ai-infrastructure"]
 featured_image: "/images/blog/the-great-architectural-cycle-and-the-next-wave-just-hit.jpg"
 ---
 

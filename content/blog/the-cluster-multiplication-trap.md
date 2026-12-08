@@ -3,8 +3,8 @@ title: "The Cluster Multiplication Trap: Why 'Just Create Another Cluster' Is th
 date: 2026-12-08
 author: "Richard Kovacs"
 description: "Why the 'create a new cluster rule is a symptom?"
-categories: ["Architecture", "Platform Engineering"]
-tags: ["kubernetes", "multi-cluster", "etcd", "cluster-sprawl", "platform-engineering", "cloud-native"]
+categories: ["Technical Leaders", "Platform Engineers"]
+tags: ["kubernetes", "multi-cluster", "etcd", "cluster-sprawl", "platform-engineering", "cloud-native", "architecture", "cost-optimization"]
 featured_image: "/images/blog/the-cluster-multiplication-trap.png"
 ---
 

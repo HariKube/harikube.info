@@ -3,8 +3,8 @@ title: "Kubernetes API Aggregation: Full-Text Search - Part 3"
 date: 2025-08-28
 author: "Richard Kovacs"
 description: "Build a demonstration full-text search API with the Kubernetes aggregation layer, register an APIService, and query indexed custom resources."
-categories: ["Tutorials", "Performance"]
-tags: ["kubernetes", "custom-api", "server-side-filtering", "operators", "data-access", "scalability"]
+categories: ["Application Developers"]
+tags: ["kubernetes", "custom-api", "server-side-filtering", "operators", "data-access", "scalability", "tutorial", "performance"]
 featured_image: "/images/blog/create-microservice-with-operator.png"
 prevTitle: "Part 2"
 prevLink: "/blog/create-microservice-with-operator-2/"

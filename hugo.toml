@@ -96,10 +96,10 @@ canonifyURLs = false
         title = "Recent Articles"
         count = 5
 
-      # Categories section
+      # Categories section (used as target audience)
       [params.blog.sidebar.categories]
         enable = false
-        title = "Categories"
+        title = "Browse by Audience"
 
       # Tags section
       [params.blog.sidebar.tags]

@@ -3,8 +3,8 @@ title: "Kubernetes is HariKube's query language, control protocol, and applicati
 date: 2026-09-01
 author: "Richard Kovacs"
 description: "Four HariKube application patterns: Kubernetes scaling, cloud-native platforms, event-driven AI agents, and shared state with Kafka streams."
-categories: ["Architecture", "AI"]
-tags: ["kubernetes", "data-streaming", "control-plane", "ai-agents", "query-language", "cloud-native-platform"]
+categories: ["Platform Engineers"]
+tags: ["kubernetes", "data-streaming", "control-plane", "ai-agents", "query-language", "cloud-native-platform", "architecture", "ai-infrastructure"]
 featured_image: "/images/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams.png"
 ---
 

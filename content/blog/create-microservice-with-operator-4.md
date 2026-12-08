@@ -3,8 +3,8 @@ title: "Build Custom Kubernetes Aggregation APIs - Part 4"
 date: 2025-09-05
 author: "Richard Kovacs"
 description: "Extend your operator with custom Kubernetes aggregation APIs, implementing handlers for namespaced and cluster-scoped resources and domain-specific logic."
-categories: ["Tutorials", "Architecture"]
-tags: ["kubernetes", "custom-api", "api-aggregation", "operators", "extension-development", "domain-services"]
+categories: ["Application Developers"]
+tags: ["kubernetes", "custom-api", "api-aggregation", "operators", "extension-development", "domain-services", "tutorial", "architecture"]
 featured_image: "/images/blog/create-microservice-with-operator.png"
 prevTitle: "Part 3"
 prevLink: "/blog/create-microservice-with-operator-3/"

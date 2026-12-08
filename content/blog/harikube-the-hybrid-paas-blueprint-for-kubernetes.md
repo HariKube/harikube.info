@@ -3,8 +3,8 @@ title: "We make Kubernetes work at enterprise scale - no more ETCD limits"
 date: 2025-10-06
 author: "Richard Kovacs"
 description: "HariKube unifies different service designs into a scalable hybrid architecture."
-categories: ["Architecture", "Platform Engineering"]
-tags: ["kubernetes", "hybrid-paas", "serverless", "operators", "aggregation-api", "multi-runtime"]
+categories: ["Platform Engineers"]
+tags: ["kubernetes", "hybrid-paas", "serverless", "operators", "aggregation-api", "multi-runtime", "architecture", "platform-engineering"]
 featured_image: "/images/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes.png"
 ---
 

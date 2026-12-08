@@ -3,8 +3,8 @@ title: "Unlock your Kubernetes to run custom resource based microservices in any
 date: 2025-05-24
 author: "Richard Kovacs"
 description: "Learn about how to distributes Kubernetes database load across multiple databases."
-categories: ["Platform Engineering", "Performance"]
-tags: ["kubernetes", "custom-resources", "operators", "sharding", "scalability", "etcd"]
+categories: ["Platform Engineers"]
+tags: ["kubernetes", "custom-resources", "operators", "sharding", "scalability", "etcd", "platform-engineering", "performance"]
 featured_image: "/images/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale.png"
 ---
 

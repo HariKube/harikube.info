@@ -3,8 +3,8 @@ title: "Build a Kubernetes Operator Controller - Part 2"
 date: 2025-08-19
 author: "Richard Kovacs"
 description: "Implement a Kubernetes operator controller with Kubebuilder, reconcile task resources, and emit events as you add business logic to your service."
-categories: ["Tutorials", "Platform Engineering"]
-tags: ["kubernetes", "operators", "controllers", "reconciliation", "services", "custom-resources"]
+categories: ["Application Developers"]
+tags: ["kubernetes", "operators", "controllers", "reconciliation", "services", "custom-resources", "tutorial", "platform-engineering"]
 featured_image: "/images/blog/create-microservice-with-operator.png"
 prevTitle: "Part 1"
 prevLink: "/blog/create-microservice-with-operator/"
