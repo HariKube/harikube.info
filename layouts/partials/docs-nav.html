@@ -9,7 +9,7 @@
 <nav class="hk-doc-nav" aria-label="{{ if eq $id "desktop-docs" }}Documentation sidebar{{ else }}Mobile documentation{{ end }}">
   <h2>Start here</h2>
   <ul role="list">
-    {{ range slice "/docs/quick-start/" "/docs/overview/" "/docs/installation/" "/docs/custom-resource/" "/docs/automation/" "/docs/monitoring/" "/docs/future-plans/" }}
+    {{ range slice "/docs/quick-start/" "/docs/overview/" "/docs/installation/" "/docs/custom-resource/" "/docs/automation/" "/docs/monitoring/" "/docs/future-plans/" "/docs/white-papers/" }}
       {{ with $page.Site.GetPage . }}
       <li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $page.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
       {{ end }}

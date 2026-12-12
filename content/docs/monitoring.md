@@ -166,5 +166,3 @@ If the service is running and healthy, you will receive a response similar to th
   "status": "SERVING"
 }
 {{< /code >}}
-
-#### [<-- Automation](/docs/automation/) | [Future Plans -->](/docs/future-plans/)

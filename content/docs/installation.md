@@ -176,5 +176,3 @@ HariKube introduces resource-based routing across multiple databases through one
     ]
 }
 {{< /details >}}
-
-#### [<-- Overview](/docs/overview/) | [Custom Resource -->](/docs/custom-resource/)

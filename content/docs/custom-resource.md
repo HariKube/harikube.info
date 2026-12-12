@@ -125,5 +125,3 @@ Temporarily disable services that depend on the resource to prevent errors cause
 
  - **Native Kubernetes Re-apply**: Perform a standard paginated GET and UPDATE cycle via the Kubernetes API. Safest approach; utilizes native Kubernetes logic without any custom development.
  - **SQL Migration**: Execute a custom SQL script directly against the underlying database to update selectors in bulk.
-
-#### [<-- Installation](/docs/installation/) | [Automation -->](/docs/automation/)

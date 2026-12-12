@@ -121,11 +121,11 @@ canonifyURLs = false
   # Global CTA Configuration (optional)
   [params.cta]
     enable = true
-    title = "Read the Technical Whitepaper!"
-    description = "Beyond the Benchmarks: If 50% of your engineering effort is currently spent on platform integration rather than business logic, your infrastructure is a bottleneck. In our tech whitepaper, we look at the real cost of complexity and how to simplify the operating model."
+    title = "Read the 200 Gbps Ingestion Whitepaper!"
+    description = "A New Cluster Every 27 Seconds: our latest engineering study models a horizontally scaled HariKube proxy tier with a central metadata snapshotter sustaining 200 Gbps and 6.67 million writes per second - and quantifies why etcd-based strategies collapse long before they get there. Free direct download, no signup."
     [params.cta.primary_button]
       text = "Download"
-      url = "/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/"
+      url = "/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition/"
 
   # Social Media Links (optional)
   [params.social]
@@ -169,7 +169,8 @@ canonifyURLs = false
         { name = "Automation", url = "/docs/automation/" },
         { name = "Monitoring", url = "/docs/monitoring/" },
         { name = "Guides", url = "/topics/" },
-        { name = "Future Plans", url = "/docs/future-plans/" }
+        { name = "Future Plans", url = "/docs/future-plans/" },
+        { name = "White Papers", url = "/docs/white-papers/" }
       ]
 
   # Footer Column 1 Menu

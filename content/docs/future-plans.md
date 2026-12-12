@@ -4,6 +4,8 @@ layout: "simple"
 description: "Explore HariKube's planned improvements in automation, observability, performance, security, and scaling, alongside current development priorities."
 prevTitle: "Monitoring"
 prevLink: "/docs/monitoring/"
+nextTitle: "White Papers"
+nextLink: "/docs/white-papers/"
 ---
 
 {{< ld-docs >}}
@@ -50,5 +52,3 @@ Support multiple encryption strategies for data in transit and at rest. This inc
 #### 6. Flexible API Server Deployment
 
 In addition to the built-in API server, support the ability to deploy dedicated API servers per resource type or resource group. This enables isolated scaling, improved fault tolerance, and performance optimization for high-traffic or latency-sensitive resources.
-
-#### [<-- Monitoring](/docs/monitoring/)

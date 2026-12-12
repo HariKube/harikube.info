@@ -38,6 +38,10 @@ genCharts:
 	(cd static/harikube-helm-charts ; helm repo index . --url https://harikube.info/harikube-helm-charts/)
 
 validate: gen
+	@# Reject en-dash (U+2013) and em-dash (U+2014) in project text sources; use '-' instead
+	@bad=$$(git ls-files | grep -vE '^(static/|node_modules/)' | xargs env LC_ALL=C grep -l $$'\xe2\x80[\x93\x94]' 2>/dev/null); \
+	if [ -n "$$bad" ]; then echo "ERROR: en/em-dash found; use '-' instead:"; echo "$$bad"; exit 1; fi
+
 	@docker run --rm \
 		-w /workspace \
 		-v $(PWD):/workspace \

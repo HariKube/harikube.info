@@ -119,5 +119,3 @@ Explore Kubernetes APIs for state management alongside Kafka for asynchronous de
 <div style="text-align: center">
   <a href="/images/harikube-architecture-overview.png" target="_blank"><img src="/images/harikube-architecture-overview.png" alt="Harikube Architecture Overview" /></a>
 </div>
-
-#### [Installation -->](/docs/installation/)

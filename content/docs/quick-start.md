@@ -115,7 +115,7 @@ In your first working terminal, update the resource:
 kubectl get shirt demo-shirt -n hk-quickstart -o jsonpath='{.spec.color}{"\n"}'
 {{< /code >}}
 
-**Expected:** the read returns `green`, and the watch prints an updated row. Stop the watch with **Ctrl+C**. You have exercised resource creation, reads, updates, and change observation—not exactly-once processing or cross-component transaction guarantees.
+**Expected:** the read returns `green`, and the watch prints an updated row. Stop the watch with **Ctrl+C**. You have exercised resource creation, reads, updates, and change observation-- not exactly-once processing or cross-component transaction guarantees.
 
 A controller or agent could now reconcile work from that state. To continue, build an [operator controller](/blog/create-microservice-with-operator-2/) or explore the [separately installed watch-to-HTTP trigger](/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/). Those integrations need their own configuration, permissions, and delivery validation; they are not installed by this smoke test.
 

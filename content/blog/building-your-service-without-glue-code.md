@@ -237,7 +237,7 @@ Simplicity is not just a DX benefit - it directly affects cost and speed.
 | Role | Traditional Stack | With HariKube |
 | :--- | :--- | :--- |
 | **CTO / Exec** | Delivery delays caused by integration-heavy architecture; high platform overhead. | **Lower TCO + faster roadmap execution** through a unified platform model. |
-| **Engineering Leads** | 20–40% of cycles spent on non-differentiating glue code and sync maintenance. | **More capacity for product work** and less operational drag. |
+| **Engineering Leads** | 20-40% of cycles spent on non-differentiating glue code and sync maintenance. | **More capacity for product work** and less operational drag. |
 | **Developers** | Context-switching across tooling silos and inconsistent local/prod behavior. | **Faster iteration loops** in clean, reproducible environments. |
 
 ---

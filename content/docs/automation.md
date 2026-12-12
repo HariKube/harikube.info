@@ -65,5 +65,3 @@ spec:
 >**!!! Custom resource reconciliation, topology config validation and secret update takes some time. Please make sure the `status.deployStatus` of the custom resource is `Active` before you create any resource affected by the policy. Error reason is stored at `status.deployStatusReason`. Creating resources before the policy has been applied will lead to "data loss" (more specifically they would stuck in the main database, and the middleware never fetch them again).**
 
 Topology automation is one building block of a cloud-native application platform: teams declare resource placement while platform operators manage database infrastructure. A shared Kubernetes API can span separate databases; shared state does not require one physical store. Follow the [operators and custom APIs learning path](/topics/kubernetes-operators/) to build application behavior around those resources.
-
-#### [<-- Custom Resource](/docs/custom-resource/) | [Monitoring -->](/docs/monitoring/)
