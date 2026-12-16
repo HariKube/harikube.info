@@ -26,6 +26,8 @@ Let that sink in, because it reframes the entire conversation about Kubernetes a
 
 ## 🚀 What 200 Gbps actually looks like
 
+> ⚠️ **Scope note - raw write performance:** All throughput figures in this post (and in the study behind it) describe **raw write-path performance**: parsing, routing, and persisting payloads. They do **not** include the cost of RBAC authorization, request validation, or admission control, which are out of scope for the model and add overhead on top of the numbers shown here.
+
 Let's start with the headline: what does the modeled architecture sustain at a 20.0 GB/s usable-payload planning target (200 Gbps line rate with operational headroom reserved)?
 
 | Object Size | Sustained Writes/s | Payload Bandwidth | On the Wire (η = 1.08-1.18) |
@@ -34,7 +36,7 @@ Let's start with the headline: what does the modeled architecture sustain at a 2
 | **512 KB** (large configs, logs, ML artifacts) | **39,063/s** | 20.0 GB/s | ~172.8-188.8 Gbps |
 | **16 MB** (bulk data objects) | **1,250/s** | 20.0 GB/s | ~172.8-188.8 Gbps |
 
-Read that first row again: **6.67 million Kubernetes-object writes per second.** For calibration, our measured Enterprise multi-database k6 suite already sustains 119.1 req/s across 6 PostgreSQL backends for a full 60 minutes - 429,180 requests, 0% failures, ~4.8× vanilla Kubernetes, which OOM-killed around minute 34. The 200 Gbps study is the scale-out model that carries that measured foundation three orders of magnitude further.
+Read that first row again: **6.67 million Kubernetes-object writes per second** - raw writes on the modeled write path, before RBAC, validation, and admission overhead. For calibration, our measured Enterprise multi-database k6 suite already sustains 119.1 req/s across 6 PostgreSQL backends for a full 60 minutes - 429,180 requests, 0% failures, ~4.8× vanilla Kubernetes, which OOM-killed around minute 34. The 200 Gbps study is the scale-out model that carries that measured foundation three orders of magnitude further.
 
 ## 🧩 What it takes: the shopping list
 
@@ -89,10 +91,11 @@ The engineering is interesting; the economics are decisive:
 - **You stop paying the cluster-churn tax.** Control planes, certificates, IP allocations, and observability stacks that would be provisioned and destroyed thousands of times per hour are simply never created.
 - **You scale by addition, not replacement.** Need more throughput? Add a proxy. More storage? Add a database target. The architecture grows by increment, not by forklift.
 - **You buy headroom, not heroics.** The 20.0 GB/s target deliberately reserves ~20% of line-rate capacity for the non-modeled realities - TLS, compaction, GC, tail latency - so the plan survives contact with production.
+- **You know exactly what the numbers mean.** The modeled figures are raw write-path throughput. RBAC authorization, request validation, and admission webhooks are not part of the model; their cost comes out of the reserved headroom in production.
 
 ## 🧪 Realistic paper, honest numbers
 
-One thing you will notice reading the study: **every number carries its epistemic status.** A "How to Read This Paper" tag system separates **[MEASURED]** benchmarks (codec timings, the k6 suite) from **[ASSUMED]** planning inputs (SQL framing placeholders, NVMe bbolt behavior) from **[DERIVED]** arithmetic - and an Assumption Register plus a Claim Strength Matrix map every load-bearing claim to the validation gate that will confirm it. Gates 1, 3, and 4 (real driver overhead, 3 KB delta fan-out, NVMe bbolt telemetry) are scheduled first precisely because they carry the most uncertainty.
+One thing you will notice reading the study: **every number carries its epistemic status - and its scope.** The headline throughput is raw write performance: it measures the write path only and explicitly excludes RBAC authorization, validation, and admission control. A "How to Read This Paper" tag system then separates **[MEASURED]** benchmarks (codec timings, the k6 suite) from **[ASSUMED]** planning inputs (SQL framing placeholders, NVMe bbolt behavior) from **[DERIVED]** arithmetic - and an Assumption Register plus a Claim Strength Matrix map every load-bearing claim to the validation gate that will confirm it. Gates 1, 3, and 4 (real driver overhead, 3 KB delta fan-out, NVMe bbolt telemetry) are scheduled first precisely because they carry the most uncertainty.
 
 **We believe this is how infrastructure engineering claims should be published:** the model, the measurements, and the gaps - all in the open, all reproducible. The blog post is optimistic because the architecture earns it; the paper stays realistic because your capacity plan depends on it.
 
